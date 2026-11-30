@@ -970,7 +970,7 @@
     },
     "uybor": {
       "seeded": true,
-      "watermark": "2026-11-22T17:35:10.310Z",
+      "watermark": "2026-11-30T09:44:40.228Z",
       "seenIds": [
         "uybor:1325370",
         "uybor:1325362",
@@ -1210,7 +1210,8 @@
         "uybor:1325654",
         "uybor:1325658",
         "uybor:1325660",
-        "uybor:1325661"
+        "uybor:1325661",
+        "uybor:1326139"
       ]
     },
     "olx": {
@@ -2220,8 +2221,8 @@
       ]
     }
   },
-  "totalNotified": 2355,
-  "lastCheckedAt": "2026-11-30T09:21:33.482Z",
-  "lastNotifiedAt": "2026-11-30T08:40:05.598Z",
+  "totalNotified": 2356,
+  "lastCheckedAt": "2026-11-30T09:52:44.204Z",
+  "lastNotifiedAt": "2026-11-30T09:46:48.920Z",
   "lastUpdateId": 940292025
 }
