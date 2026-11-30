@@ -3,7 +3,7 @@
   "sources": {
     "joymee": {
       "seeded": true,
-      "watermark": "2026-11-30T06:59:47.579Z",
+      "watermark": "2026-11-30T08:16:58.228Z",
       "seenIds": [
         "joymee:542877",
         "joymee:606814",
@@ -964,7 +964,8 @@
         "joymee:622625",
         "joymee:622688",
         "joymee:622743",
-        "joymee:622848"
+        "joymee:622848",
+        "joymee:622989"
       ]
     },
     "uybor": {
@@ -2219,8 +2220,8 @@
       ]
     }
   },
-  "totalNotified": 2354,
-  "lastCheckedAt": "2026-11-30T08:22:05.405Z",
-  "lastNotifiedAt": "2026-11-30T07:32:42.561Z",
+  "totalNotified": 2355,
+  "lastCheckedAt": "2026-11-30T08:51:46.075Z",
+  "lastNotifiedAt": "2026-11-30T08:40:05.598Z",
   "lastUpdateId": 940292025
 }
