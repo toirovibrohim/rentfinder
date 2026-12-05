@@ -3,7 +3,7 @@
   "sources": {
     "joymee": {
       "seeded": true,
-      "watermark": "2026-12-05T04:58:41.443Z",
+      "watermark": "2026-12-05T07:21:12.116Z",
       "seenIds": [
         "joymee:542877",
         "joymee:606814",
@@ -975,12 +975,13 @@
         "joymee:626874",
         "joymee:627521",
         "joymee:628699",
-        "joymee:628792"
+        "joymee:628792",
+        "joymee:628954"
       ]
     },
     "uybor": {
       "seeded": true,
-      "watermark": "2026-12-03T15:32:55.153Z",
+      "watermark": "2026-12-05T07:30:29.021Z",
       "seenIds": [
         "uybor:1325370",
         "uybor:1325362",
@@ -1224,7 +1225,8 @@
         "uybor:1326139",
         "uybor:1326158",
         "uybor:1326287",
-        "uybor:1326344"
+        "uybor:1326344",
+        "uybor:1326463"
       ]
     },
     "olx": {
@@ -2234,8 +2236,8 @@
       ]
     }
   },
-  "totalNotified": 2369,
-  "lastCheckedAt": "2026-12-05T06:58:52.136Z",
-  "lastNotifiedAt": "2026-12-05T05:01:45.471Z",
+  "totalNotified": 2371,
+  "lastCheckedAt": "2026-12-05T07:33:01.876Z",
+  "lastNotifiedAt": "2026-12-05T07:33:01.876Z",
   "lastUpdateId": 940292025
 }
