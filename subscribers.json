@@ -1,7 +1,7 @@
 {
   "v": 1,
   "note": "Encrypted approved-chat list. Decrypt with SUBSCRIBER_KEY.",
-  "iv": "L9ta8MCya3POb34A",
-  "tag": "kluz3RAw0Jhw+hO01Q2s+g==",
-  "data": "ZYM="
+  "iv": "rM2CiT4RBjgvszYW",
+  "tag": "R+iTjNE65G7jWZv4xkmooA==",
+  "data": "hEMFahtNq3Z0LViJX9enSILbUrOOIoz42ULNbYXnFWE/QURtYh5U4U1uhFI+ZAs2j57bq3LApuTTCmzAYAVJkcmQtLy0Q7QLq/NdulhccupHielhsGNk1XHnzqB/hlRbfrS10uI+RAZSDp5cnzBQzh5WeAkNnXFR1yN22+R0zTUN926sbspZKYnpqJGoBim1lk6MrC/1VcNRFtHPxn9pWfcz590+fRtqF16nwsYJuafOuvG43HNe6IOLZZgkZsTiKPjqxsBAkhpRWUNMlG+YhZ0bsHpgweVuCYKyBMPc1pya9GWMZKXMIUpEB0U8fYFJO6a/huerDDdqifpTgkec+Grw7ZKe"
 }
